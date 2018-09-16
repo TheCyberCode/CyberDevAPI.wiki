@@ -1,0 +1,1 @@
+https://www.spigotmc.org/wiki/plugin-yml/
