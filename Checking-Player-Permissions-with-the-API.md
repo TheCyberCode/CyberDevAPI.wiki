@@ -1,4 +1,4 @@
-# Using the CyberDevAPI
+
 
 
 ## Using the Auth (Checking if player has permission)
