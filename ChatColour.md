@@ -1,2 +1,2 @@
-CyberDevAPI.ChatColour("")
+`CyberDevAPI.ChatColour("&cExample") `
 Supports & colour codes. 
